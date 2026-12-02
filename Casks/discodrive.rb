@@ -1,6 +1,6 @@
 cask "discodrive" do
-  version "0.1.8"
-  sha256 "662ffc52b3e6dc41283a259bcd9a9125bc559902d964413dfbff78695dcce01a"
+  version "0.1.9"
+  sha256 "d1d9d5d3f12c42aa58d1d797632b968a120fe5629e23b515b442d6166d15f552"
 
   url "https://github.com/discodrive-cloud/discodrive-apps/releases/download/v#{version}/DiscoDrive-#{version}-macos.dmg"
   name "DiscoDrive"

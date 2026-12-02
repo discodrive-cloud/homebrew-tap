@@ -1,18 +1,18 @@
 class DiscodriveDaemon < Formula
   desc "Headless sync daemon for the DiscoDrive personal cloud"
   homepage "https://github.com/discodrive-cloud/discodrive-apps"
-  version "0.1.8"
+  version "0.1.9"
   license "PolyForm-Noncommercial-1.0.0"
 
   depends_on :linux
 
   on_arm do
-    url "https://github.com/discodrive-cloud/discodrive-apps/releases/download/v0.1.8/discodrive-daemon-linux-arm64.tar.gz"
-    sha256 "a8ed137789c38665afaa862e768fc3af056f437b217e89fded48cdb97865a10f"
+    url "https://github.com/discodrive-cloud/discodrive-apps/releases/download/v0.1.9/discodrive-daemon-linux-arm64.tar.gz"
+    sha256 "dc7a66ed787459ae635afc63d46c96baabbc4d289adf5b63ad2e6c1c431da368"
   end
   on_intel do
-    url "https://github.com/discodrive-cloud/discodrive-apps/releases/download/v0.1.8/discodrive-daemon-linux-amd64.tar.gz"
-    sha256 "808709036106c9d91e14da57751729f7a1799c841cd521f5010cc8b900904931"
+    url "https://github.com/discodrive-cloud/discodrive-apps/releases/download/v0.1.9/discodrive-daemon-linux-amd64.tar.gz"
+    sha256 "e2ec5f12b268a92c7c69a8ae833b562b3db29fe91a85b7e92787a0e9cd23b354"
   end
 
   def install
