@@ -1,28 +1,28 @@
 class DiscodriveCli < Formula
   desc "DiscoDrive from the terminal and inside your AI assistant (dd-cli, dd-mcp)"
   homepage "https://github.com/discodrive-cloud/discodrive-cli"
-  version "0.1.3"
+  version "0.1.4"
   license "PolyForm-Noncommercial-1.0.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/discodrive-cloud/discodrive-cli/releases/download/v0.1.3/discodrive-cli-0.1.3-darwin-arm64.tar.gz"
-      sha256 "d0c4012f1f78838113b1682d4ce7b2fcc600f4d3f84e036b0e6a572d01f07892"
+      url "https://github.com/discodrive-cloud/discodrive-cli/releases/download/v0.1.4/discodrive-cli-0.1.4-darwin-arm64.tar.gz"
+      sha256 "a41e5c1119ca8e0f9cd58c08b1d18e10231a94172ef745cbd69a06bb23b7cdf8"
     end
     on_intel do
-      url "https://github.com/discodrive-cloud/discodrive-cli/releases/download/v0.1.3/discodrive-cli-0.1.3-darwin-amd64.tar.gz"
-      sha256 "153cf4b47e364ca422f78a3eefd81d1d45f5db292e4304ece1690f192c962e3b"
+      url "https://github.com/discodrive-cloud/discodrive-cli/releases/download/v0.1.4/discodrive-cli-0.1.4-darwin-amd64.tar.gz"
+      sha256 "b5eb1c50d29aee934e1f875dad747466ced0c43ef5f7a1d8a201b9782ceb48ae"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/discodrive-cloud/discodrive-cli/releases/download/v0.1.3/discodrive-cli-0.1.3-linux-arm64.tar.gz"
-      sha256 "3c34d8f80cd2b2494032d54549f6539fb3dda0b5bf0e161c99f728484d78189a"
+      url "https://github.com/discodrive-cloud/discodrive-cli/releases/download/v0.1.4/discodrive-cli-0.1.4-linux-arm64.tar.gz"
+      sha256 "4910c5609ba93e930d4cdba7832a000ef591fd613405cb28bc2d7c213014d815"
     end
     on_intel do
-      url "https://github.com/discodrive-cloud/discodrive-cli/releases/download/v0.1.3/discodrive-cli-0.1.3-linux-amd64.tar.gz"
-      sha256 "44e4958357394ff6a0c7299baad7c2f76b641844a6296e0af44feea35bbb75a3"
+      url "https://github.com/discodrive-cloud/discodrive-cli/releases/download/v0.1.4/discodrive-cli-0.1.4-linux-amd64.tar.gz"
+      sha256 "453aa68604fd98eb99d0ee7a4f450844d51e5d89d34cbbe5ef04654e058496de"
     end
   end
 
